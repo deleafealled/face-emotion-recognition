@@ -1,0 +1,49 @@
+{
+  "test_accuracy": 0.632282,
+  "test_macro_f1": 0.611364,
+  "test_samples": 5390,
+  "per_class": {
+    "angry": {
+      "precision": 0.536,
+      "recall": 0.5497,
+      "f1": 0.5428,
+      "support": 744
+    },
+    "disgust": {
+      "precision": 0.5179,
+      "recall": 0.6988,
+      "f1": 0.5949,
+      "support": 83
+    },
+    "fear": {
+      "precision": 0.4855,
+      "recall": 0.4135,
+      "f1": 0.4466,
+      "support": 769
+    },
+    "happy": {
+      "precision": 0.8803,
+      "recall": 0.8228,
+      "f1": 0.8506,
+      "support": 1349
+    },
+    "sad": {
+      "precision": 0.4888,
+      "recall": 0.5279,
+      "f1": 0.5076,
+      "support": 913
+    },
+    "surprise": {
+      "precision": 0.6981,
+      "recall": 0.777,
+      "f1": 0.7354,
+      "support": 601
+    },
+    "neutral": {
+      "precision": 0.5975,
+      "recall": 0.6058,
+      "f1": 0.6016,
+      "support": 931
+    }
+  }
+}
